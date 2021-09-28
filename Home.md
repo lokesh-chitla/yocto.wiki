@@ -5,8 +5,8 @@ Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building 
 
 * **Clone Yocto project or get tarfile :**
 
-          * " git clone -b hardknott git://git.yoctoproject.org/poky.git "
-          * " wget http://downloads.yoctoproject.org/releases/yocto/yocto-3.3.3/poky-hardknott-25.0.3.tar.bz2 "
+           * git clone -b hardknott git://git.yoctoproject.org/poky.git 
+           * wget http://downloads.yoctoproject.org/releases/yocto/yocto-3.3.3/poky-hardknott-25.0.3.tar.bz2 "
 
 * **Build process :**
 
@@ -19,8 +19,9 @@ Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building 
            > bitbake core-image-sato
              **_NOTE : Initially failed with error .. # #ERROR:  OE-core's config sanity checker detected a potential misconfiguration.._**
              As a work around with creating the respective file **"touch conf/sanity.conf" **able to handle for now :)
-             Then, build supposed to start with command " bitbake core-image-sato "
-             Once build done will see logs :
+             Then, build supposed to start with command and once build done will see logs :
+
+           > bitbake core-image-sato
 
              ***
              ..
@@ -116,3 +117,4 @@ Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building 
             root      974103  8.9  0.1 3011696 509336 pts/0  Sl+  07:10   0:19 /root/build/poky-hardknott-25.0.3/build/tmp/work/x86_64-linux/qemu-helper-native/1.0-r1/recipe-sysroot-native/usr/bin/qemu-system-x86_64 -device virtio-net-pci,netdev=net0,mac=52:54:00:12:34:02 -netdev tap,id=net0,ifname=tap0,script=no,downscript=no -object rng-random,filename=/dev/urandom,id=rng0 -device virtio-rng-pci,rng=rng0 -drive file=/root/build/poky-hardknott-25.0.3/build/tmp/deploy/images/qemux86-64/core-image-minimal-qemux86-64-20210928010026.rootfs.ext4,if=virtio,format=raw -usb -device usb-tablet -cpu core2duo -m 256 -serial mon:vc -serial null -kernel /root/build/poky-hardknott-25.0.3/build/tmp/deploy/images/qemux86-64/bzImage--5.10.60+git0+bce2813b16_65ba2a0d84-r0-qemux86-64-20210928010026.bin -append root=/dev/vda rw  mem=256M ip=192.168.7.2::192.168.7.1:255.255.255.0 oprofile.timer=1
             root      989702  0.0  0.0  17672  2448 pts/2    S+   07:14   0:00 grep --color=auto qemu
             #
+***
