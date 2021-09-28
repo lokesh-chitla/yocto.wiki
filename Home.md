@@ -106,9 +106,9 @@ Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building 
             -rw-r--r-- 2 root root 7.2M Sep 28 06:57 modules--5.10.60+git0+bce2813b16_65ba2a0d84-r0-qemux86-64-20210928010026.tgz
             lrwxrwxrwx 2 root root   76 Sep 28 06:57 modules-qemux86-64.tgz -> modules--5.10.60+git0+bce2813b16_65ba2a0d84-r0-qemux86-64-20210928010026.tgz
 
-* **Build OS verify ** 
+* **Build OS verify** 
 
-            OS launch with QEMU as : " runqemu qemux86-64 "
+            OS launch with QEMU as : " _**runqemu qemux86-64**_ "
 
             # During the OS running ..
             # ps aux |grep qemu
