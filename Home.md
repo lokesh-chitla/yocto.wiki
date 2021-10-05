@@ -1,4 +1,4 @@
-Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building using Yocto framework in Ubuntu.
+Welcome to the yocto analysis notes wiki, which focuses on Linux OS building using Yocto framework in Ubuntu.
 
 * **Dependencies installation :**
           " apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat cpio libsdl1.2-dev xterm python python3 python3-pip python3-pexpect xz-utils debianutils iputils-ping "
@@ -21,7 +21,7 @@ Welcome to the yocto analysis notes wiki, will be focusing on Linux OS building 
              As a work around with creating the respective file **"touch conf/sanity.conf" **able to handle for now :)
              Then, build supposed to start with command and once build done will see logs :
 
-           > bitbake core-image-sato
+           > touch conf/sanity.conf && bitbake core-image-sato
 
              ***
              ..
